@@ -1,4 +1,4 @@
-FROM eclipse-temurin:19.0.2_7-jre
+FROM eclipse-temurin:21.0.13.1_2-jre
 
 ENV TUPLES_SPACE_PORT_NUMBER=80
 ENV TUPLES_SPACE_SERVICE_PATH=tuplespace
